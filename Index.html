@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CSUN Map Quiz</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="game">
+    <!-- Left side: instructions, questions and results -->
+    <div id="panel">
+      <h1>Map Quiz. Please double click on the map the location of:</h1>
+      <div id="questions"></div>
+    </div>
+
+    <!-- Right side: the map is drawn here by initMap() in script.js -->
+    <div id="map"></div>
+  </div>
+
+  <script src="script.js"></script>
+  <script
+    src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBcXVO0r4WW1T6HmX2-Z1aL_XrGLoHC0c0&callback=initMap"
+    async defer
+  ></script>
+</body>
+</html>
